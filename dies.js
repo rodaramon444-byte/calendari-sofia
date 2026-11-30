@@ -1,0 +1,27 @@
+// Edita títols, missatges i rutes. Les propostes són exemples: consulta la guia.
+window.SORPRESES = [
+ {titol:'', text:'', video:'media/video-dia-01.mp4', peu:'un video una mica cutre pero fet en amor'},
+ {titol:'Un instant per guardar', text:'Hi ha mirades que fan que tot s’ature una miqueta.', fotos:['media/foto-02.jpg','media/foto-03.jpg']},
+ {titol:'La nostra llum', text:'M’agrada trobar-te fins i tot en els dies més senzills.', fotos:['media/foto-04.jpg']},
+ {titol:'Una espurna', text:'Una mica de llum per a aquesta nit de desembre.', video:'media/video-01.mp4'},
+ {titol:'Un pla per a dos', text:'Proposta: triem una pel·lícula, preparem alguna cosa bona i fem del sofà el nostre lloc preferit.'},
+ {titol:'Ben a prop', text:'Els millors detalls sovint caben en una abraçada.', fotos:['media/foto-03.jpg']},
+ {titol:'Petites companyies', text:'Una dosi de tendresa per a hui.', fotos:['media/foto-06.jpg','media/foto-07.jpg']},
+ {titol:'Brindem', text:'Pels moments compartits i per tots els que encara ens esperen.', video:'media/video-02.mp4'},
+ {titol:'Una pregunta', text:'Proposta: quina cançó posaries a un dia perfecte junts? Escoltem-la ben a prop.'},
+ {titol:'Mirades', text:'Sofia, tens aquesta manera de fer més bonic qualsevol instant.', fotos:['media/foto-04.jpg']},
+ {titol:'Un paisatge', text:'M’agrada pensar en tots els camins que encara podem descobrir plegats.', fotos:['media/foto-05.jpg']},
+ {titol:'A taula', text:'Les coses bones tenen millor gust quan les compartim.', fotos:['media/foto-08.jpg','media/foto-11.jpg']},
+ {titol:'Una pausa dolça', text:'Proposta: preparem una beguda calenta i dediquem-nos una estona sense presses.'},
+ {titol:'Somriures', text:'Una imatge per recordar que la felicitat també viu en els gestos menuts.', fotos:['media/foto-09.jpg']},
+ {titol:'Un glop de vida', text:'Un petit fragment per tornar a somriure.', video:'media/video-03.mp4'},
+ {titol:'Un desig', text:'Proposta: escrivim cadascú un desig per compartir i guardem-los per a més endavant.'},
+ {titol:'Junts', text:'Entre tantes imatges, sempre em quede amb la sort de tenir-te a prop.', fotos:['media/foto-01.jpg','media/foto-04.jpg']},
+ {titol:'Una cosa que m’agrada de tu', text:'La manera com la teua presència pot fer més càlid un dia qualsevol.'},
+ {titol:'Un moment a taula', text:'Per les converses, les rialles i les estones que es fan curtes.', fotos:['media/foto-10.jpg']},
+ {titol:'Un petit joc', text:'Proposta: diguem-nos tres coses petites que ens facen somriure de l’altre.'},
+ {titol:'Una mirada més', text:'M’encanta que aquesta història tinga tants instants per tornar a mirar.', fotos:['media/foto-02.jpg','media/foto-09.jpg']},
+ {titol:'Una cita pendent', text:'Proposta: reservem una estona només per a nosaltres i decidim junts què ens ve de gust fer.'},
+ {titol:'Quasi Nadal', text:'Que aquests dies ens porten calma, rialles i moltes abraçades.', fotos:['media/foto-05.jpg']},
+ {titol:'Per a tu, Sofia', text:'Gràcies per cada somriure, cada gest i cada instant compartit. Bon Nadal, amor. ♡', fotos:['media/foto-01.jpg','media/foto-04.jpg','media/foto-08.jpg']}
+];
