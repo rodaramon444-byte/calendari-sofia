@@ -1,7 +1,7 @@
 // Edita títols, missatges i rutes. Les propostes són exemples: consulta la guia.
 window.SORPRESES = [
  {titol:'', text:'', video:'media/video-dia-01.mp4', peu:'un video una mica cutre pero fet en amor'},
- {titol:'', text:'una xocolatina per a una altra xocolatina', fotos:['media/foto-09.jpg']},
+ {titol:'', text:'una xocolatina per a una altra xocolatina ;)', fotos:['media/foto-09.jpg']},
  {titol:'La nostra llum', text:'M’agrada trobar-te fins i tot en els dies més senzills.', fotos:['media/foto-04.jpg']},
  {titol:'Una espurna', text:'Una mica de llum per a aquesta nit de desembre.', video:'media/video-01.mp4'},
  {titol:'Un pla per a dos', text:'Proposta: triem una pel·lícula, preparem alguna cosa bona i fem del sofà el nostre lloc preferit.'},
