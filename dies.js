@@ -2,7 +2,7 @@
 window.SORPRESES = [
  {titol:'', text:'', video:'media/video-dia-01.mp4', peu:'un video una mica cutre pero fet en amor'},
  {titol:'', text:'una xocolatina per a una altra xocolatina ;)', fotos:['media/foto-09.jpg']},
- {titol:'', text:'un detallet que se que tancanta', fotos:['media/calendari-advent.svg?v=3']},
+ {titol:'', text:'un detallet que se que tancanta', fotos:['media/calendari-milka.jpg']},
  {titol:'Una espurna', text:'Una mica de llum per a aquesta nit de desembre.', video:'media/video-01.mp4'},
  {titol:'Un pla per a dos', text:'Proposta: triem una pel·lícula, preparem alguna cosa bona i fem del sofà el nostre lloc preferit.'},
  {titol:'Ben a prop', text:'Els millors detalls sovint caben en una abraçada.', fotos:['media/foto-03.jpg']},

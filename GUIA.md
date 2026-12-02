@@ -17,3 +17,5 @@ Les còpies de `media` s'han preparat sense metadades fotogràfiques. Abans de p
 El calendari utilitza HTML, CSS i JavaScript estàtics. Crea un repositori dedicat a GitHub i puja-hi el contingut de `web-sofia` a l'arrel (amb `index.html` a l'arrel). No cal pujar `previsualitzacio.html`. A **Settings → Pages**, selecciona el desplegament des d'una branca i tria la branca i l'arrel on has pujat els fitxers. GitHub mostrarà l'adreça de la web quan estiga disponible. Aquest projecte és dins d'un repositori existent no relacionat; no s'ha modificat ni publicat.
 
 El calendari usa la data del dispositiu en la zona Europe/Madrid i permet obrir els dies anteriors. El bloqueig és visual: els fitxers d'un lloc de GitHub Pages són públics i es poden consultar directament. El progrés és local a cada navegador i dispositiu.
+
+Imatge del calendari Milka del dia 3: fotografia de producte de [Piccantino](https://www.piccantino.com/milka/tender-moments-advent-calendar).
