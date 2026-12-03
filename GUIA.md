@@ -20,4 +20,4 @@ El calendari usa la data del dispositiu en la zona Europe/Madrid i permet obrir 
 
 Imatge del calendari Milka del dia 3: fotografia de producte de [Piccantino](https://www.piccantino.com/milka/tender-moments-advent-calendar).
 
-Imatge del local Bok Food del dia 4: [La Tocineria](https://latocineria.es/restaurante-bok-food/); s’han desenfocat les persones que hi apareixen.
+Imatge del dia 4: logotip del [web de Bok Food](https://bokfood.es/).
