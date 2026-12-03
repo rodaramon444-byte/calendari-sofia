@@ -3,7 +3,7 @@ window.SORPRESES = [
  {titol:'', text:'', video:'media/video-dia-01.mp4', peu:'un video una mica cutre pero fet en amor'},
  {titol:'', text:'una xocolatina per a una altra xocolatina ;)', fotos:['media/foto-09.jpg']},
  {titol:'', text:'un detallet que se que tancanta', fotos:['media/calendari-milka.jpg']},
- {titol:'Un val per un sopar al Book Food', text:'Per gaudir d’un dels nostres llocs preferits, junts. ♡', fotos:['media/bok-food-logo.png']},
+ {titol:'Un val per un sopar al Book Food', text:"Vaaaa que se que t'anacantaa", fotos:['media/bok-food-logo.png']},
  {titol:'Un pla per a dos', text:'Proposta: triem una pel·lícula, preparem alguna cosa bona i fem del sofà el nostre lloc preferit.'},
  {titol:'Ben a prop', text:'Els millors detalls sovint caben en una abraçada.', fotos:['media/foto-03.jpg']},
  {titol:'Petites companyies', text:'Una dosi de tendresa per a hui.', fotos:['media/foto-06.jpg','media/foto-07.jpg']},
