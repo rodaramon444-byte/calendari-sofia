@@ -19,3 +19,5 @@ El calendari utilitza HTML, CSS i JavaScript estàtics. Crea un repositori dedic
 El calendari usa la data del dispositiu en la zona Europe/Madrid i permet obrir els dies anteriors. El bloqueig és visual: els fitxers d'un lloc de GitHub Pages són públics i es poden consultar directament. El progrés és local a cada navegador i dispositiu.
 
 Imatge del calendari Milka del dia 3: fotografia de producte de [Piccantino](https://www.piccantino.com/milka/tender-moments-advent-calendar).
+
+Imatge del local Bok Food del dia 4: [La Tocineria](https://latocineria.es/restaurante-bok-food/); s’han desenfocat les persones que hi apareixen.
