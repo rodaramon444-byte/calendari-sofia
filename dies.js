@@ -4,7 +4,7 @@ window.SORPRESES = [
  {titol:'', text:'una xocolatina per a una altra xocolatina ;)', fotos:['media/foto-09.jpg']},
  {titol:'', text:'un detallet que se que tancanta', fotos:['media/calendari-milka.jpg']},
  {titol:'Un val per un sopar al Book Food', text:"Vaaaa que se que t'anacantaa", fotos:['media/bok-food-logo.png']},
- {titol:'Un pla per a dos', text:'Proposta: triem una pel·lícula, preparem alguna cosa bona i fem del sofà el nostre lloc preferit.'},
+ {titol:'Val per una nit de cine en tu', text:'Tu tries la pel·li, jo preparo algo per picar i la manta la compartim. ♡', fotos:['media/foto-01.jpg']},
  {titol:'Ben a prop', text:'Els millors detalls sovint caben en una abraçada.', fotos:['media/foto-03.jpg']},
  {titol:'Petites companyies', text:'Una dosi de tendresa per a hui.', fotos:['media/foto-06.jpg','media/foto-07.jpg']},
  {titol:'Brindem', text:'Pels moments compartits i per tots els que encara ens esperen.', video:'media/video-02.mp4'},
