@@ -79,4 +79,4 @@ dialog[data-day="06"] .modal-inner{background:linear-gradient(#fffaf5e8,#f2e7f1e
 /* Foto més visible al missatge i record de veu a la finestreta descoberta. */
 dialog[data-day="06"] .modal-inner{background:linear-gradient(#fffaf5b8,#f2e7f1cf),url('media/foto-dia6.jpg') center/cover no-repeat}.door-audio{position:absolute;right:9px;top:36px;padding:5px 7px;border-radius:20px;background:#f5e8f0e8;color:#65465f;font:600 10px/1 Arial,sans-serif;letter-spacing:1px;box-shadow:0 2px 6px #29182b55}
 
-dialog[data-day="06"] .modal-inner{background:linear-gradient(#fffaf58c,#f2e7f1a8),url("media/foto-dia6.jpg") center/cover no-repeat}dialog[data-day="06"] #modal-title,dialog[data-day="06"] #modal-day{text-shadow:0 1px 5px #fff9}
+dialog[data-day="06"] .modal-inner{background:linear-gradient(#fffaf53d,#f2e7f15c),url("media/foto-dia6.jpg") center/cover no-repeat}dialog[data-day="06"] #modal-title,dialog[data-day="06"] #modal-day{text-shadow:0 1px 5px #fff9}
