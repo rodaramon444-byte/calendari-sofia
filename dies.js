@@ -6,7 +6,7 @@ window.SORPRESES = [
  {titol:'Un val per un sopar al Book Food', text:"Vaaaa que se que t'anacantaa", fotos:['media/bok-food-logo.png']},
  {titol:'val per a una nit de cine', text:'tu tries pel·li, i io compro algo per a picar i compartim manteta', fotos:['media/foto-dia5.jpg']},
  {titol:'Un missatge per a tu', text:'', audio:'media/audio-dia6.m4a', miniatura:'media/foto-dia6.jpg'},
- {titol:'Petites companyies', text:'Una dosi de tendresa per a hui.', fotos:['media/foto-06.jpg','media/foto-07.jpg']},
+ {titol:'Taaaaaaan Lindooos', text:'avui toca xocolatina del calendari', fotos:['media/foto-06.jpg','media/foto-07.jpg']},
  {titol:'Brindem', text:'Pels moments compartits i per tots els que encara ens esperen.', video:'media/video-02.mp4'},
  {titol:'Una pregunta', text:'Proposta: quina cançó posaries a un dia perfecte junts? Escoltem-la ben a prop.'},
  {titol:'Mirades', text:'Sofia, tens aquesta manera de fer més bonic qualsevol instant.', fotos:['media/foto-04.jpg']},
