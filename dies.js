@@ -8,7 +8,7 @@ window.SORPRESES = [
  {titol:'Un missatge per a tu', text:'', audio:'media/audio-dia6.m4a', miniatura:'media/foto-dia6.jpg'},
  {titol:'Taaaaaaan Lindooos', text:'avui toca xocolatina del calendari', fotos:['media/foto-06.jpg','media/foto-07.jpg']},
  {titol:'Brindem', text:'Pels moments compartits i per tots els que encara ens esperen.', video:'media/video-02.mp4'},
- {titol:'Una pregunta', text:'Proposta: quina cançó posaries a un dia perfecte junts? Escoltem-la ben a prop.'},
+ {titol:'Per a tu, Sofia', text:'Entre totes les coses boniques, una de les meues preferides és poder compartir-les en tu. ♡', fotos:['media/foto-03.jpg']},
  {titol:'Mirades', text:'Sofia, tens aquesta manera de fer més bonic qualsevol instant.', fotos:['media/foto-04.jpg']},
  {titol:'Un paisatge', text:'M’agrada pensar en tots els camins que encara podem descobrir plegats.', fotos:['media/foto-05.jpg']},
  {titol:'A taula', text:'Les coses bones tenen millor gust quan les compartim.', fotos:['media/foto-08.jpg','media/foto-11.jpg']},
