@@ -10,7 +10,7 @@ window.SORPRESES = [
  {titol:'Brindem', text:'Pels moments compartits i per tots els que encara ens esperen.', video:'media/video-02.mp4'},
  {titol:'la dupla fen tik toks', text:'gracies per les rises fen tik toks, te amo', video:'media/video-dia9.mp4'},
  {titol:'', text:'la millor copiloto del mon ❤️', video:'media/video-dia10.mp4'},
- {titol:'Un paisatge', text:'M’agrada pensar en tots els camins que encara podem descobrir plegats.', fotos:['media/foto-05.jpg']},
+ {titol:'', text:'la de viatges que mos queden per a fer ♡', fotos:['media/foto-05.jpg']},
  {titol:'A taula', text:'Les coses bones tenen millor gust quan les compartim.', fotos:['media/foto-08.jpg','media/foto-11.jpg']},
  {titol:'Una pausa dolça', text:'Proposta: preparem una beguda calenta i dediquem-nos una estona sense presses.'},
  {titol:'Somriures', text:'Una imatge per recordar que la felicitat també viu en els gestos menuts.', fotos:['media/foto-09.jpg']},
