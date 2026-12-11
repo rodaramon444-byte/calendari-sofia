@@ -15,7 +15,7 @@ window.SORPRESES = [
  {titol:'una abraçada de les nostres', text:'una abraçada ben forta de les que arreglen qualsevol dia ♡', fotos:['media/foto-dia6.jpg']},
  {titol:'quina sort la meua', text:'una foto teua per recordar-te lo guapa que eres ♡', fotos:['media/foto-02.jpg']},
  {titol:'un recordatori per a tu', text:'t’estimo molt, reina, i m’encanta compartir la vida en tu ♡'},
- {titol:'la meua companyia preferida', text:'en tu qualsevol pla és un bon pla ♡', fotos:['media/foto-03.jpg','media/foto-04.jpg']},
+ {titol:'tu i jo ♡', text:'m’encanta compartir cada moment en tu', fotos:['media/foto-carretera.jpg']},
  {titol:'mira quins dos', text:'no me canso de vore fotos nostres ♡', fotos:['media/foto-01.jpg']},
  {titol:'un petó per a tu', text:'avui te toca un petó ben gran 😘'},
  {titol:'mos agrada lo bo', text:'sempre és millor compartir les coses bones en tu ♡', fotos:['media/foto-10.jpg']},
