@@ -12,16 +12,16 @@ window.SORPRESES = [
  {titol:'', text:'la millor copiloto del mon ❤️', video:'media/video-dia10.mp4'},
  {titol:'', text:'la de viatges que mos queden per a fer ♡', fotos:['media/foto-05.jpg']},
  {titol:'com mos agrada lo bo', text:'damun tens un cuiner que no veas... 👨‍🍳', fotos:['media/foto-08.jpg','media/foto-11.jpg']},
- {titol:'una abraçada de les nostres', text:'una abraçada ben forta de les que arreglen qualsevol dia ♡', fotos:['media/foto-dia6.jpg']},
+ {titol:'una abraçada de les nostres', text:'una abraçada ben forta de les que arreglen qualsevol dia ♡', fotos:['media/foto-carretera.jpg']},
  {titol:'quina sort la meua', text:'una foto teua per recordar-te lo guapa que eres ♡', fotos:['media/foto-02.jpg']},
  {titol:'un brindis per natros', text:'per moltes rises i molts moments junts 🥂', video:'media/video-03.mp4'},
  {titol:'la meua companyia preferida', text:'en tu qualsevol pla és un bon pla ♡', fotos:['media/foto-03.jpg','media/foto-04.jpg']},
  {titol:'mira quins dos', text:'no me canso de vore fotos nostres ♡', fotos:['media/foto-01.jpg']},
- {titol:'un petó per a tu', text:'avui te toca un petó ben gran 😘', fotos:['media/foto-09.jpg']},
- {titol:'mos agrada lo bo', text:'sempre és millor compartir les coses bones en tu ♡', fotos:['media/foto-08.jpg','media/foto-11.jpg']},
+ {titol:'un petó per a tu', text:'avui te toca un petó ben gran 😘'},
+ {titol:'mos agrada lo bo', text:'sempre és millor compartir les coses bones en tu ♡', fotos:['media/foto-10.jpg']},
  {titol:'una estoneta junts', text:'avui et regalo un val per una abraçada i una estona només per a natros ♡'},
- {titol:'lo nostre', text:'m’agrada molt fer el tonto i riure en tu ♡', fotos:['media/foto-dia5.jpg']},
- {titol:'ja queda poquet', text:'i jo cada dia tinc més ganes de seguir sumant moments en tu ♡', fotos:['media/foto-04.jpg']},
+ {titol:'lo nostre', text:'m’agrada molt fer el tonto i riure en tu ♡', fotos:['media/foto-12.jpg']},
+ {titol:'ja queda poquet', text:'i jo cada dia tinc més ganes de seguir sumant moments en tu ♡', fotos:['media/foto-detall.jpg']},
  {titol:'quasi Nadal', text:'una miqueta de llum per a tu, que fas més bonics los meus dies ✨', video:'media/video-01.mp4'},
- {titol:'Bon Nadal, Sofia', text:'gràcies per compartir tants moments en mi. t’estimo moltíssim, reina ♡', fotos:['media/foto-01.jpg','media/foto-dia6.jpg','media/foto-04.jpg']}
+ {titol:'Bon Nadal, Sofia', text:'gràcies per compartir tants moments en mi. t’estimo moltíssim, reina ♡', fotos:['media/foto-nadal.jpg']}
 ];
