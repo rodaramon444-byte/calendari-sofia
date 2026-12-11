@@ -12,7 +12,7 @@ window.SORPRESES = [
  {titol:'', text:'la millor copiloto del mon ❤️', video:'media/video-dia10.mp4'},
  {titol:'', text:'la de viatges que mos queden per a fer ♡', fotos:['media/foto-05.jpg']},
  {titol:'com mos agrada lo bo', text:'damun tens un cuiner que no veas... 👨‍🍳', fotos:['media/foto-08.jpg','media/foto-11.jpg']},
- {titol:'una abraçada de les nostres', text:'una abraçada ben forta de les que arreglen qualsevol dia ♡', fotos:['media/foto-carretera.jpg']},
+ {titol:'una abraçada de les nostres', text:'una abraçada ben forta de les que arreglen qualsevol dia ♡', fotos:['media/foto-dia6.jpg']},
  {titol:'quina sort la meua', text:'una foto teua per recordar-te lo guapa que eres ♡', fotos:['media/foto-02.jpg']},
  {titol:'un recordatori per a tu', text:'t’estimo molt, reina, i m’encanta compartir la vida en tu ♡'},
  {titol:'la meua companyia preferida', text:'en tu qualsevol pla és un bon pla ♡', fotos:['media/foto-03.jpg','media/foto-04.jpg']},
